@@ -1,0 +1,5 @@
+[functions.send-approval-email]
+verify_jwt = true
+
+[functions.delete-member]
+verify_jwt = true

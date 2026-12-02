@@ -1,0 +1,13 @@
+{
+  "projectId": "68158597",
+  "functions": {
+    "send-approval-email": {
+      "hasChanged": false,
+      "hash": "6ec0b244ce27916b0b977688aa4aac8397c4ea77ae28d67e9281ea7a671a63ee"
+    },
+    "delete-member": {
+      "hasChanged": false,
+      "hash": "837d2047d96ddb42f29932a4d96b783be8ee93754397a0c167272a883472f8e3"
+    }
+  }
+}
