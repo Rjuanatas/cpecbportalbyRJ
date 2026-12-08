@@ -1,15 +1,13 @@
 import React, { useState } from 'react';
-import { Eye, EyeOff, Lock, Mail, AlertCircle, GraduationCap } from 'lucide-react';
+import { Eye, EyeOff, Lock, Mail, AlertCircle } from 'lucide-react';
 import { useAuth } from '../../contexts/AuthContext';
 
 interface LoginPageProps {
   onGoRegister: () => void;
   onForgotPassword: () => void;
-  onGoNewMemberSignup: () => void;
-  onGoCCPE2021Signup: () => void;
 }
 
-export default function LoginPage({ onGoRegister, onForgotPassword, onGoNewMemberSignup, onGoCCPE2021Signup }: LoginPageProps) {
+export default function LoginPage({ onGoRegister, onForgotPassword }: LoginPageProps) {
   const { signIn } = useAuth();
   const [email, setEmail] = useState('');
   const [password, setPassword] = useState('');
@@ -46,7 +44,7 @@ export default function LoginPage({ onGoRegister, onForgotPassword, onGoNewMembe
           </div>
         </div>
 
-        <div className="animate-fadeInUp mt-16">
+        <div className="animate-fadeInUp my-auto -translate-y-6 py-6">
           <h1 className="text-white text-4xl font-bold leading-tight mb-6">
             Welcome to the<br />
             <span className="text-accent-300">CPECB Renewal</span><br />
@@ -175,57 +173,8 @@ export default function LoginPage({ onGoRegister, onForgotPassword, onGoNewMembe
               </button>
             </form>
 
-            <div className="mt-5 space-y-4">
-              {/* Card 1 — CCpE announcement */}
-              <div
-                className="rounded-3xl border bg-[#DFF2FC] px-6 py-6 text-center"
-                style={{ borderColor: '#1647FF' }}
-              >
-                <div
-                  className="mx-auto mb-4 flex h-14 w-14 items-center justify-center rounded-2xl"
-                  style={{ backgroundColor: '#1647FF' }}
-                >
-                  <GraduationCap className="h-7 w-7 text-white" />
-                </div>
-                <h3 className="text-navy-900 text-lg font-bold leading-snug sm:text-xl">
-                  CCPE Registration Now Open
-                </h3>
-                <p className="mx-auto mt-2 max-w-md text-sm leading-relaxed text-gray-600">
-                  Graduated with a BS Computer Engineering degree in 2021 or later? Apply for your Certified Computer Engineer (CCPE) certification.
-                </p>
-                <button
-                  onClick={onGoCCPE2021Signup}
-                  className="mt-3 text-base font-bold transition-colors hover:opacity-80"
-                  style={{ color: '#1647FF' }}
-                >
-                  Apply for CCpE
-                </button>
-                <p className="mt-1.5 text-xs font-bold" style={{ color: '#1647FF' }}>
-                  For graduates from 2021 onward
-                </p>
-              </div>
-
-              {/* Card 2 — New certification application */}
-              <div
-                className="rounded-3xl border bg-[#DFF2FC] px-6 py-5 text-center"
-                style={{ borderColor: '#1647FF' }}
-              >
-                <h3 className="text-navy-900 text-base font-bold leading-snug sm:text-lg">
-                  Do you want to apply for CCpE or PCpE certification?
-                </h3>
-                <p className="mx-auto mt-2 max-w-md text-xs leading-relaxed text-gray-600 sm:text-sm">
-                  For those who earned a Computer Engineering degree in 2000 or earlier.
-                </p>
-                <button
-                  onClick={onGoNewMemberSignup}
-                  className="mt-3 text-base font-bold transition-colors hover:opacity-80"
-                  style={{ color: '#1647FF' }}
-                >
-                  Sign up here
-                </button>
-              </div>
-
-              {/* Card 3 — Renewal account registration */}
+            <div className="mt-5">
+              {/* Registration card for already-certified users */}
               <div
                 className="rounded-3xl border bg-[#DFF2FC] px-6 py-5 text-center"
                 style={{ borderColor: '#1647FF' }}

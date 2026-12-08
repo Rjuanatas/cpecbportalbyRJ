@@ -77,8 +77,6 @@ function AppContent() {
       <LoginPage
         onGoRegister={() => setAuthView('register')}
         onForgotPassword={() => setAuthView('forgot')}
-        onGoNewMemberSignup={() => setAuthView('new-member-signup')}
-        onGoCCPE2021Signup={() => setAuthView('ccpe-2021-signup')}
       />
     );
   }
