@@ -31,7 +31,7 @@ export default function LoginPage({ onGoRegister, onForgotPassword, onGoNewMembe
     <div className="min-h-screen bg-cpecb-bg flex">
       {/* Left hero panel */}
       <div
-        className="hidden lg:flex flex-col justify-between w-1/2 px-14 py-12"
+        className="hidden lg:flex flex-col w-1/2 px-14 py-12"
         style={{ background: 'linear-gradient(160deg, #001F5B 0%, #0056B8 60%, #4DA3FF 100%)' }}
       >
         <div className="flex items-center gap-4">
@@ -46,7 +46,7 @@ export default function LoginPage({ onGoRegister, onForgotPassword, onGoNewMembe
           </div>
         </div>
 
-        <div className="animate-fadeInUp">
+        <div className="animate-fadeInUp mt-16">
           <h1 className="text-white text-4xl font-bold leading-tight mb-6">
             Welcome to the<br />
             <span className="text-accent-300">CPECB Renewal</span><br />
@@ -70,14 +70,14 @@ export default function LoginPage({ onGoRegister, onForgotPassword, onGoNewMembe
           </div>
         </div>
 
-        <p className="text-blue-300 text-sm">
+        <p className="text-blue-300 text-sm mt-auto">
           &copy; {new Date().getFullYear()} Computer Engineering Certification Board (CPECB). All rights reserved.
         </p>
       </div>
 
       {/* Right login form */}
-      <div className="flex-1 flex items-center justify-center px-6 py-12">
-        <div className="w-full max-w-md animate-fadeInUp">
+      <div className="flex-1 flex items-center justify-center px-4 py-8 sm:px-6">
+        <div className="w-full max-w-[600px] animate-fadeInUp">
           {/* Mobile logo */}
           <div className="lg:hidden flex flex-col items-center mb-8">
             <img
@@ -89,20 +89,20 @@ export default function LoginPage({ onGoRegister, onForgotPassword, onGoNewMembe
             <p className="text-gray-500 text-sm">Professional Certification Renewal Portal</p>
           </div>
 
-          <div className="card p-8">
-            <div className="mb-7">
+          <div className="card p-6 sm:p-8">
+            <div className="mb-5">
               <h2 className="text-navy-900 text-2xl font-bold">Sign In</h2>
               <p className="text-gray-500 text-sm mt-1">Access your renewal portal account</p>
             </div>
 
             {error && (
-              <div className="mb-5 flex items-start gap-3 bg-red-50 border border-red-200 rounded-lg px-4 py-3 text-red-700 text-sm">
+              <div className="mb-4 flex items-start gap-3 bg-red-50 border border-red-200 rounded-lg px-4 py-3 text-red-700 text-sm">
                 <AlertCircle className="w-4 h-4 mt-0.5 shrink-0" />
                 <span>{error}</span>
               </div>
             )}
 
-            <form onSubmit={handleSubmit} className="space-y-5">
+            <form onSubmit={handleSubmit} className="space-y-4">
               <div>
                 <label className="label">Email Address</label>
                 <div className="relative">
@@ -175,14 +175,14 @@ export default function LoginPage({ onGoRegister, onForgotPassword, onGoNewMembe
               </button>
             </form>
 
-            <div className="mt-6 space-y-6">
+            <div className="mt-5 space-y-4">
               {/* Card 1 — CCpE announcement */}
               <div
-                className="rounded-3xl border bg-[#DFF2FC] px-6 py-8 text-center"
+                className="rounded-3xl border bg-[#DFF2FC] px-6 py-6 text-center"
                 style={{ borderColor: '#1647FF' }}
               >
                 <div
-                  className="mx-auto mb-5 flex h-14 w-14 items-center justify-center rounded-2xl"
+                  className="mx-auto mb-4 flex h-14 w-14 items-center justify-center rounded-2xl"
                   style={{ backgroundColor: '#1647FF' }}
                 >
                   <GraduationCap className="h-7 w-7 text-white" />
@@ -190,35 +190,35 @@ export default function LoginPage({ onGoRegister, onForgotPassword, onGoNewMembe
                 <h3 className="text-navy-900 text-lg font-bold leading-snug sm:text-xl">
                   CCPE Registration Now Open
                 </h3>
-                <p className="mx-auto mt-2 max-w-sm text-sm leading-relaxed text-gray-600">
+                <p className="mx-auto mt-2 max-w-md text-sm leading-relaxed text-gray-600">
                   Graduated with a BS Computer Engineering degree in 2021 or later? Apply for your Certified Computer Engineer (CCPE) certification.
                 </p>
                 <button
                   onClick={onGoCCPE2021Signup}
-                  className="mt-4 text-base font-bold transition-colors hover:opacity-80"
+                  className="mt-3 text-base font-bold transition-colors hover:opacity-80"
                   style={{ color: '#1647FF' }}
                 >
                   Apply for CCpE
                 </button>
-                <p className="mt-2 text-xs font-bold" style={{ color: '#1647FF' }}>
+                <p className="mt-1.5 text-xs font-bold" style={{ color: '#1647FF' }}>
                   For graduates from 2021 onward
                 </p>
               </div>
 
               {/* Card 2 — New certification application */}
               <div
-                className="rounded-3xl border bg-[#DFF2FC] px-6 py-6 text-center"
+                className="rounded-3xl border bg-[#DFF2FC] px-6 py-5 text-center"
                 style={{ borderColor: '#1647FF' }}
               >
                 <h3 className="text-navy-900 text-base font-bold leading-snug sm:text-lg">
                   Do you want to apply for CCpE or PCpE certification?
                 </h3>
-                <p className="mx-auto mt-2 max-w-sm text-xs leading-relaxed text-gray-600 sm:text-sm">
+                <p className="mx-auto mt-2 max-w-md text-xs leading-relaxed text-gray-600 sm:text-sm">
                   For those who earned a Computer Engineering degree in 2000 or earlier.
                 </p>
                 <button
                   onClick={onGoNewMemberSignup}
-                  className="mt-4 text-base font-bold transition-colors hover:opacity-80"
+                  className="mt-3 text-base font-bold transition-colors hover:opacity-80"
                   style={{ color: '#1647FF' }}
                 >
                   Sign up here
@@ -227,7 +227,7 @@ export default function LoginPage({ onGoRegister, onForgotPassword, onGoNewMembe
 
               {/* Card 3 — Renewal account registration */}
               <div
-                className="rounded-3xl border bg-[#DFF2FC] px-6 py-6 text-center"
+                className="rounded-3xl border bg-[#DFF2FC] px-6 py-5 text-center"
                 style={{ borderColor: '#1647FF' }}
               >
                 <h3 className="text-navy-900 text-base font-bold leading-snug sm:text-lg">
@@ -235,7 +235,7 @@ export default function LoginPage({ onGoRegister, onForgotPassword, onGoNewMembe
                 </h3>
                 <button
                   onClick={onGoRegister}
-                  className="mt-4 text-base font-bold transition-colors hover:opacity-80"
+                  className="mt-3 text-base font-bold transition-colors hover:opacity-80"
                   style={{ color: '#1647FF' }}
                 >
                   Register here
@@ -244,7 +244,7 @@ export default function LoginPage({ onGoRegister, onForgotPassword, onGoNewMembe
             </div>
           </div>
 
-          <p className="text-center text-xs text-gray-400 mt-6">
+          <p className="text-center text-xs text-gray-400 mt-5">
             Certify Locally, Practice Globally &mdash; CPECB Est. 2019
           </p>
         </div>
