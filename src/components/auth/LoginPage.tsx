@@ -180,7 +180,7 @@ export default function LoginPage({ onGoRegister, onForgotPassword }: LoginPageP
                 style={{ borderColor: '#1647FF' }}
               >
                 <h3 className="text-navy-900 text-base font-bold leading-snug sm:text-lg">
-                  Already certified and want to renew and don&rsquo;t have an account?
+                  Already certified and want to renew but don&rsquo;t have an account?
                 </h3>
                 <button
                   onClick={onGoRegister}
