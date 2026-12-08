@@ -1,5 +1,5 @@
 import React, { useState } from 'react';
-import { Eye, EyeOff, Lock, Mail, AlertCircle, GraduationCap, ChevronRight } from 'lucide-react';
+import { Eye, EyeOff, Lock, Mail, AlertCircle, GraduationCap } from 'lucide-react';
 import { useAuth } from '../../contexts/AuthContext';
 
 interface LoginPageProps {
@@ -175,46 +175,72 @@ export default function LoginPage({ onGoRegister, onForgotPassword, onGoNewMembe
               </button>
             </form>
 
-            <div className="mt-5 rounded-xl border border-royal-200 bg-gradient-to-br from-blue-50 to-royal-50/50 p-4">
-              <div className="flex items-start gap-3">
-                <div className="w-9 h-9 bg-royal-500 rounded-lg flex items-center justify-center shrink-0">
-                  <GraduationCap className="w-5 h-5 text-white" />
-                </div>
-                <div className="flex-1">
-                  <p className="text-sm font-bold text-navy-900">CCPE Registration Now Open</p>
-                  <p className="text-xs text-gray-600 mt-1 leading-relaxed">
-                    Graduated with a BS Computer Engineering degree in 2021 or later? Apply for your Certified Computer Engineer (CCPE) certification.
-                  </p>
-                  <button
-                    onClick={onGoCCPE2021Signup}
-                    className="mt-3 inline-flex items-center gap-1.5 text-sm font-semibold text-royal-500 hover:text-royal-700 transition-colors"
-                  >
-                    Apply for CCPE
-                    <ChevronRight className="w-4 h-4" />
-                  </button>
-                </div>
-              </div>
-            </div>
-
-            <div className="mt-6 text-center">
-              <p className="text-sm text-gray-600">
-                Already certified but don't have an account?{' '}
-                <button
-                  onClick={onGoRegister}
-                  className="text-royal-500 hover:text-royal-700 font-semibold transition-colors"
+            <div className="mt-6 space-y-6">
+              {/* Card 1 — CCpE announcement */}
+              <div
+                className="rounded-3xl border bg-[#DFF2FC] px-6 py-8 text-center"
+                style={{ borderColor: '#1647FF' }}
+              >
+                <div
+                  className="mx-auto mb-5 flex h-14 w-14 items-center justify-center rounded-2xl"
+                  style={{ backgroundColor: '#1647FF' }}
                 >
-                  Register here
+                  <GraduationCap className="h-7 w-7 text-white" />
+                </div>
+                <h3 className="text-navy-900 text-lg font-bold leading-snug sm:text-xl">
+                  CCPE Registration Now Open
+                </h3>
+                <p className="mx-auto mt-2 max-w-sm text-sm leading-relaxed text-gray-600">
+                  Graduated with a BS Computer Engineering degree in 2021 or later? Apply for your Certified Computer Engineer (CCPE) certification.
+                </p>
+                <button
+                  onClick={onGoCCPE2021Signup}
+                  className="mt-4 text-base font-bold transition-colors hover:opacity-80"
+                  style={{ color: '#1647FF' }}
+                >
+                  Apply for CCpE
                 </button>
-              </p>
-              <p className="text-sm text-gray-600 mt-2">
-                New to CPECB?{' '}
+                <p className="mt-2 text-xs font-bold" style={{ color: '#1647FF' }}>
+                  For graduates from 2021 onward
+                </p>
+              </div>
+
+              {/* Card 2 — New certification application */}
+              <div
+                className="rounded-3xl border bg-[#DFF2FC] px-6 py-6 text-center"
+                style={{ borderColor: '#1647FF' }}
+              >
+                <h3 className="text-navy-900 text-base font-bold leading-snug sm:text-lg">
+                  Do you want to apply for CCpE or PCpE certification?
+                </h3>
+                <p className="mx-auto mt-2 max-w-sm text-xs leading-relaxed text-gray-600 sm:text-sm">
+                  For those who earned a Computer Engineering degree in 2000 or earlier.
+                </p>
                 <button
                   onClick={onGoNewMemberSignup}
-                  className="text-royal-500 hover:text-royal-700 font-semibold transition-colors"
+                  className="mt-4 text-base font-bold transition-colors hover:opacity-80"
+                  style={{ color: '#1647FF' }}
                 >
                   Sign up here
                 </button>
-              </p>
+              </div>
+
+              {/* Card 3 — Renewal account registration */}
+              <div
+                className="rounded-3xl border bg-[#DFF2FC] px-6 py-6 text-center"
+                style={{ borderColor: '#1647FF' }}
+              >
+                <h3 className="text-navy-900 text-base font-bold leading-snug sm:text-lg">
+                  Already certified and want to renew and don&rsquo;t have an account?
+                </h3>
+                <button
+                  onClick={onGoRegister}
+                  className="mt-4 text-base font-bold transition-colors hover:opacity-80"
+                  style={{ color: '#1647FF' }}
+                >
+                  Register here
+                </button>
+              </div>
             </div>
           </div>
 
