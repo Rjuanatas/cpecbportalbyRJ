@@ -47,11 +47,10 @@ export default function LoginPage({ onGoRegister, onForgotPassword }: LoginPageP
         <div className="animate-fadeInUp my-auto -translate-y-6 py-6">
           <h1 className="text-white text-4xl font-bold leading-tight mb-6">
             Welcome to the<br />
-            <span className="text-accent-300">CPECB Renewal</span><br />
-            Portal
+            <span className="text-accent-300">CPECB Portal</span>
           </h1>
           <p className="text-blue-200 text-lg leading-relaxed max-w-md">
-            Renew your CCPE and PCPE certifications online through a secure and streamlined digital renewal process.
+            Apply for and renew your CCPE and PCPE certifications online through a secure and streamlined digital renewal process.
           </p>
 
           <div className="mt-10 grid grid-cols-3 gap-4">
